@@ -1,3 +1,13 @@
+## Build & Run
+```
+npm install -g babel babel-cli nodemon cross-env webpack webpack-dev-server
+npm install
+npm run build
+npm run start
+```
+코드 수정 사항이 있을 경우 npm run build 와 npm run start를 모두 시행해주어야 반영이 됨.
+
+
 ## Technologies
 * Nodejs
 * Express
